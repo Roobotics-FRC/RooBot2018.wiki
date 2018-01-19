@@ -1,0 +1,1 @@
+* You must put the `libCTRE_PhoenixCCI.so` file in `~/wpilib/java/current/lib/native` (create the `native` folder, as it does not exist by default) so that it will be properly deployed when running `gradle loadLibraries`
